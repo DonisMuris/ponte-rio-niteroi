@@ -1,0 +1,25 @@
+{
+ "portal": "https://dados.antt.gov.br",
+ "coleta": "2026-11-29",
+ "nota": "sha256 e bytes são os dos arquivos usados na versão publicada. Se a ANTT atualizar o arquivo, o hash muda e baixar.py avisa.",
+ "arquivos": [
+  {
+   "destino": "data/raw/antt_acidentes/demostrativo_acidentes_ecoponte.csv",
+   "dataset": "acidentes-rodovias",
+   "pagina": "https://dados.antt.gov.br/dataset/acidentes-rodovias",
+   "procura": "demostrativo_acidentes_ecoponte.csv",
+   "licenca": "CC BY",
+   "bytes": 722717,
+   "sha256": "5f1b0193d2a4b3ab989abbe5c6597e02f7fa4ecccc776c7e2cfed0cbb6ca5146"
+  },
+  {
+   "destino": "data/raw/antt_sat/volume-sat-ecoponte.csv",
+   "dataset": "volume-sat",
+   "pagina": "https://dados.antt.gov.br/dataset/volume-sat",
+   "procura": "volume-sat-ecoponte.csv",
+   "licenca": "CC BY",
+   "bytes": 40184321,
+   "sha256": "a71082302da9455bdb69c9d4a8419fea5574d3025a0abf2c7b34cf5b8be99882"
+  }
+ ]
+}

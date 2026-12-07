@@ -1,0 +1,20 @@
+# Dependências e saídas de build
+node_modules/
+dist/
+src/.observablehq/
+__pycache__/
+.venv/
+
+# Dados brutos (baixados por `make baixar`, conferidos por data/fontes.json)
+data/raw/
+data/tmp/
+data/star/
+*.parcial
+
+# Dados derivados (gerados por `make data` a partir dos brutos)
+src/data/*.parquet
+src/data/meta.json
+
+# Sistema
+.DS_Store
+Thumbs.db

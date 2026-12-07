@@ -1,0 +1,5 @@
+inicio,fim,sentido,motivo,fonte_url,confianca,nota
+2021-09-21T14:40,2021-09-21T15:21,ambos,vento,"https://www.em.com.br/app/noticia/nacional/2021/09/21/interna_nacional,1307670/ventos-de-mais-de-70-km-h-atingem-o-rio-e-interditam-ponte-rio-niteroi.shtml",conferida,duração noticiada de 41 min
+2022-11-14T18:25,2022-11-14T21:33,ambos,colisão de navio,https://agenciabrasil.ebc.com.br/geral/noticia/2022-11/apos-colisao-de-navio-ponte-rio-niteroi-e-totalmente-liberada,conferida,fim = liberação parcial; duas faixas só foram liberadas pouco antes das 11h de 15/11; início por Olhar Digital (PRF diz pouco depois das 18h)
+2026-04-02T17:56,2026-04-02T18:29,ambos,vento,https://cidadedeniteroi.com/transito/ponte-rio-niteroi-interditada-veja-o-impacto-dos-ventos-fortes-na-saida-do-feriado/,conferida,comboio; duração noticiada de cerca de 30 min
+2026-07-29T00:00,,não confirmado,vento,https://www.band.com.br/bandnews-fm/rio-de-janeiro/noticias/fortes-ventos-assustam-motoristas-na-ponte-rio-niteroi-202607301109,não conferida,página recusou acesso automático (403)
