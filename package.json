@@ -1,0 +1,10 @@
+{
+  "name": "ponte-rio-niteroi",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "observable preview --no-open",
+    "build": "node scripts/validate-palette.mjs && observable build"
+  },
+  "dependencies": {"@observablehq/framework": "1.13.4"}
+}
