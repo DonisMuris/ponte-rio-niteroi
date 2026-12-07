@@ -1,0 +1,43 @@
+# Refaz o caminho inteiro a cada push, sem publicar nada: download conferido por sha256,
+# normalização, asserts das conclusões e build do dashboard. Os brutos ficam em cache pela
+# chave de data/fontes.json, então o portal da ANTT só é acessado quando o manifesto muda.
+name: Pipeline
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  pipeline:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.11"
+          cache: pip
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/cache@v6
+        with:
+          path: data/raw
+          key: antt-${{ hashFiles('data/fontes.json') }}
+      - run: pip install -r requirements.txt
+      - run: npm ci
+      - name: Baixar da ANTT e conferir o sha256
+        run: python etl/baixar.py
+      - name: Normalizar (asserts de sentido e natureza)
+        run: python etl/build.py
+      - name: Perfil e análises (asserts das conclusões)
+        run: python etl/perfil.py
+      - name: Docs gerados batem com os versionados
+        run: git diff --exit-code docs/
+      - name: Build do dashboard
+        run: npm run build
